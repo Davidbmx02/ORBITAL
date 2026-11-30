@@ -23,6 +23,7 @@ int main() {
     comet.save_log("orbital_log.txt");
     comet.run_file("commands.txt");
     comet.print_status();
+    comet.print_log("orbital_log.txt");
 
     return 0;
 }

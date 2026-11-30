@@ -15,5 +15,6 @@ public:
     void run_command(string cmd);
     void save_log(string filename) const;
     void run_file(string filename);
+    void print_log(string filename) const;
 
 };

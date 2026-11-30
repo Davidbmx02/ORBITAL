@@ -50,3 +50,18 @@ void Satellite::run_file(string filename) {
 
 }
 
+void Satellite::print_log(string filename) const {
+    ifstream file(filename);
+    string line;
+    int n = 1;
+
+    cout << "--- Mission Log ---" << endl;
+
+    while (getline(file, line)) {
+         cout << n << ". " << line << endl;
+         n++;
+    }
+    file.close();
+
+}
+
